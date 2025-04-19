@@ -2,6 +2,11 @@
 用户请自行甄别其合法性，本站不对内容负责。
 直播部分建议自行搞定iptv
 
+ ➤ CatVod
+```
+https://tvbox.catvod.com/catvod.json
+```
+
  ➤ 饭太硬（只能用APP访问,不稳定）
 ```
 https://www.xn--sss604efuw.com/tv
