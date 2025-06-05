@@ -2,7 +2,7 @@
 用户请自行甄别其合法性，本站不对内容负责。
 直播部分建议自行搞定iptv
 
- ➤ CatVod
+ ➤ 影视猫 CatVod
 ```
 https://tvbox.catvod.com/catvod.json
 ```
