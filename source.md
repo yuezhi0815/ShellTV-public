@@ -7,9 +7,9 @@
 https://tvbox.catvod.com/catvod.json
 ```
 
- ➤ 饭太硬（只能用APP访问,不稳定）
+ ➤ 饭太硬
 ```
-https://www.xn--sss604efuw.com/tv
+http://www.饭太硬.com/tv
 ```
  ➤ 饭太硬备份（只能用ShellTV APP访问）
 ```
