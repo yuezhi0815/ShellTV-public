@@ -85,7 +85,7 @@
 
 ### 网盘挂载
 
-<img src="images/drive.png" alt="Example Image" width="600" >
+<img src="images/drive2.png" alt="Example Image" width="600" >
 
 --- 
 
