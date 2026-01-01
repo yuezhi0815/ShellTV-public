@@ -32,6 +32,9 @@ http://118.195.187.6:12345/tvbox/tvbox/file?name=shell.json
 ```
 http://我不是.摸鱼儿.top
 ```
+```
+http://我不是.摸鱼儿.com
+```
 
  ➤ 吃猫的鱼
 ```
