@@ -9,11 +9,6 @@
 http://影视仓.com
 ```
 
- ➤ OK321
-```
-http://ok321.top/tv
-```
-
  ➤ 影视猫 CatVod
 ```
 https://tvbox.catvod.com/catvod.json
@@ -23,6 +18,7 @@ https://tvbox.catvod.com/catvod.json
 ```
 http://www.饭太硬.com/tv
 ```
+
  ➤ 饭太硬备份（只能用ShellTV APP访问）
 ```
 http://118.195.187.6:12345/tvbox/tvbox/file?name=shell.json
@@ -36,19 +32,13 @@ http://我不是.摸鱼儿.top
 http://我不是.摸鱼儿.com
 ```
 
- ➤ 吃猫的鱼
-```
-https://d.kstore.dev/download/7213/吃猫的鱼
-```
  ➤ 肥猫
 ```
 https://肥猫.com
 ```
+
  ➤ 王二小放牛娃
 ```
 http://tvbox.王二小放牛娃.top
 ```
- ➤ 菜妮丝 XBPQ
-```
-https://tv.xn--yhqu5zs87a.top
-```
+
