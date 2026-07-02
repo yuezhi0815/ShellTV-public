@@ -87,6 +87,10 @@
 
 <img src="images/drive2.png" alt="Example Image" width="600" >
 
+### 直播、回看
+
+<img src="images/live2.png" alt="Example Image" width="600" >
+
 --- 
 
 ## 🔑 玩法
