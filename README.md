@@ -17,8 +17,8 @@
 - 这里是[网上几个源(点击)](source.md)，使用时，请自行甄别版权的合法性。
 
 <img src="images/home_fast.jpeg" alt="Example Image" width="600" >
-<img src="images/setting_fast.jpg" alt="Example Image" width="600" >
-<img src="images/config_fast.jpeg" alt="Example Image" width="600" >
+<img src="images/setting_fast.jepg" alt="Example Image" width="600" >
+<img src="images/config_fast.png" alt="Example Image" width="600" >
 
 
 ---
