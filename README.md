@@ -65,7 +65,7 @@
 
 ### 数据源选择
 
-<img src="images/source_select.jpg![输入图片说明](images/source_select.jpg)" alt="Example Image" width="600" >
+<img src="images/source_select.jpg" alt="Example Image" width="600" >
 
 ### 搜索页
 
