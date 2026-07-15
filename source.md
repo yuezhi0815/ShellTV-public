@@ -12,9 +12,9 @@ http://影视仓.com
 https://tvbox.catvod.com/catvod.json
 ```
 
- ➤ 饭太硬（故障）
+ ➤ 饭太硬（备份）
 ```
-http://www.饭太硬.com/tv
+http://fty.xxooo.cf/tv
 ```
 
  ➤ 饭太硬备份（只能用ShellTV APP访问）
