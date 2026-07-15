@@ -12,7 +12,7 @@ http://影视仓.com
 https://tvbox.catvod.com/catvod.json
 ```
 
- ➤ 饭太硬
+ ➤ 饭太硬（故障）
 ```
 http://www.饭太硬.com/tv
 ```
@@ -22,7 +22,7 @@ http://www.饭太硬.com/tv
 http://118.195.187.6:12345/tvbox/tvbox/file?name=shell.json
 ```
 
- ➤ 摸鱼儿
+ ➤ 摸鱼儿（故障）
 ```
 http://我不是.摸鱼儿.top
 ```
@@ -30,7 +30,7 @@ http://我不是.摸鱼儿.top
 http://我不是.摸鱼儿.com
 ```
 
- ➤ 肥猫
+ ➤ 肥猫（故障）
 ```
 https://肥猫.com
 ```
