@@ -6,37 +6,3 @@
 ```
 http://影视仓.com
 ```
-
- ➤ 影视猫 CatVod
-```
-https://tvbox.catvod.com/catvod.json
-```
-
- ➤ 饭太硬（备份）
-```
-http://fty.xxooo.cf/tv
-```
-
- ➤ 饭太硬备份（只能用ShellTV APP访问）
-```
-http://118.195.187.6:12345/tvbox/tvbox/file?name=shell.json
-```
-
- ➤ 摸鱼儿（故障）
-```
-http://我不是.摸鱼儿.top
-```
-```
-http://我不是.摸鱼儿.com
-```
-
- ➤ 肥猫（故障）
-```
-https://肥猫.com
-```
-
- ➤ 王二小放牛娃
-```
-http://tvbox.王二小放牛娃.top
-```
-
