@@ -16,7 +16,7 @@ https://tvbox.catvod.com/catvod.json
 
  ➤ 饭太硬
 ```
-http://www.饭太硬.com/tv
+http://www.饭太硬.cc/tv
 
 http://fty.888484.xyz/
 ```
