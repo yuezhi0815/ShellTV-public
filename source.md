@@ -3,22 +3,16 @@
 直播部分建议自行搞定iptv
 已知问题：如果源配置文件中“快看影视”或“尘落影视”站点，会显示“不支持魔改版本”，然后退出，可以手动删除这两个站点。
 
-
- ➤ 影视仓 
-```
-http://影视仓.com
-```
-
- ➤ 影视猫 CatVod
-```
-https://tvbox.catvod.com/catvod.json
-```
-
  ➤ 饭太硬
 ```
 http://www.饭太硬.cc/tv
 
 http://fty.888484.xyz/
+```
+
+ ➤ 影视猫 CatVod
+```
+https://tvbox.catvod.com/catvod.json
 ```
 
  ➤ 饭太硬备份（只能用ShellTV APP访问）
@@ -42,5 +36,9 @@ https://肥猫.com
  ➤ 王二小放牛娃
 ```
 http://tvbox.王二小放牛娃.top
+```
+ ➤ 影视仓 
+```
+http://影视仓.com
 ```
  
