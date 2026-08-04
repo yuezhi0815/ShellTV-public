@@ -10,11 +10,6 @@ http://www.饭太硬.cc/tv
 http://fty.888484.xyz/
 ```
 
- ➤ 影视猫 CatVod
-```
-https://tvbox.catvod.com/catvod.json
-```
-
  ➤ 饭太硬备份（只能用ShellTV APP访问）
 ```
 http://118.195.187.6:12345/tvbox/tvbox/file?name=shell.json
@@ -40,5 +35,9 @@ http://tvbox.王二小放牛娃.top
  ➤ 影视仓 
 ```
 http://影视仓.com
+```
+ ➤ 影视猫 CatVod
+```
+https://tvbox.catvod.com/catvod.json
 ```
  
