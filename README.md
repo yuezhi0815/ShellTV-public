@@ -157,8 +157,11 @@
 不同IPTV运营商的回看频道参数有所不同，如果网上找不到，需要自己用wireshark等工具抓包进行分析。
 
 ⚠️ 如果你是进阶玩家，可以在[源配置文件（.json）](./源配置样例.json)中引用已上传到机顶盒的[直播配置文件（.m3u）](./直播配置传统格式.m3u)，无需在系统设置中另行[配置直播源](./images/iptv.jpg)。
-   
 
+## 📺 与66TV的整合
+66TV是基于 LTvLauncher 深度定制，整合ShellTV播放能力，专注于影视观看场景的电视桌面Launcher。
+你可以下载安装 [66TV_Gitee](https://gitee.com/shelltv/66TV),[66TV_Github](https://github.com/yuezhi0815/66TV)  ，达到更好的使用体验（ShellTV版本要求 v2.1及以上）。
+<img src="images/66tv.jpg" alt="Example Image" width="600" >
 
 ## 🎉 捐赠
 **电视壳子**部分特色功能依赖于服务器资源，为覆盖基本开销，我们接受捐赠。您的捐赠将用于云服务器的维护，并支持我们走得更远。
